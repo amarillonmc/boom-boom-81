@@ -6,8 +6,8 @@ source_url: "https://number81.xyz/index.php?topic=797.0"
 author: "Justfish"
 created_at_raw: "九月 24, 2025, 07:49 上午"
 created_at_iso: "2025-09-24T07:49:00+08:00"
-fetched_at_raw: "2026-09-11 10:30:25 +0800"
-fetched_at_iso: "2026-09-11T10:30:25.587553+08:00"
+fetched_at_raw: "2026-10-14 23:46:38 +0800"
+fetched_at_iso: "2026-10-14T23:46:38.052104+08:00"
 has_spoiler: false
 spoiler_export_ok: true
 missing_sections: []
@@ -100,6 +100,10 @@ VERSUS (https://number81.xyz/index.php?topic=4164)
 羽一 (https://number81.xyz/index.php?topic=4360)
 念星歌 (https://number81.xyz/index.php?topic=4468)
 GigaChad (https://number81.xyz/index.php?topic=4495)
+伊卡菈-德拉卡娜鲁（Ikara-Drakanaruk） (https://number81.xyz/index.php?topic=4868)
+埃尔埃德（EL-ID） (https://number81.xyz/index.php?topic=4943)
+秋久久 (https://number81.xyz/index.php?topic=4985)
+招财进宝 (https://number81.xyz/index.php?topic=4992)
 
 **神上（位面之主~单体）：**
 恐怖铁皮人 (https://number81.xyz/index.php?topic=2562)
@@ -193,6 +197,7 @@ Lord·of·罪罚 (ロード・オブ・ザイバツ) (https://number81.xyz/index
 【白胡子】爱德华·纽盖特 (https://number81.xyz/index.php?topic=4161)
 天体之魔法少女 - 满天星 (https://number81.xyz/index.php?topic=4223)
 网友手操五条悟 (https://number81.xyz/index.php?topic=4558)
+麦提艾尔（Mighty-Al） (https://number81.xyz/index.php?topic=4944)
 
 **准神（理论上应该是神级，但表现不到神级）：**
 「万象天灵」坤仑 (https://number81.xyz/index.php?topic=424)
@@ -221,6 +226,8 @@ Lord·of·罪罚 (ロード・オブ・ザイバツ) (https://number81.xyz/index
 大力·D·一聋 (https://number81.xyz/index.php?topic=1230)
 Mega图图犬 (Mega Smeargle) (https://number81.xyz/index.php?topic=3920)
 那个打群架永远会来撑场面的很强很强但永远没声没息躺下的哥们 (https://number81.xyz/index.php?topic=4557)
+你说的对，这就是奎桑提 (https://number81.xyz/index.php?topic=4916)
+"交通亭"量产型 (https://number81.xyz/index.php?topic=4982)
 
 **狂（战斗力远超常人/大多数异态魔女的常态战力）：**
 Hank (https://number81.xyz/index.php?topic=683)
