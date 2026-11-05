@@ -6,8 +6,8 @@ source_url: "https://number81.xyz/index.php?topic=4868.0"
 author: "Justfish"
 created_at_raw: "九月 16, 2026, 03:01 下午"
 created_at_iso: "2026-09-16T15:01:00+08:00"
-fetched_at_raw: "2026-10-15 00:10:01 +0800"
-fetched_at_iso: "2026-10-15T00:10:01.868440+08:00"
+fetched_at_raw: "2026-11-05 09:16:50 +0800"
+fetched_at_iso: "2026-11-05T09:16:50.890179+08:00"
 has_spoiler: false
 spoiler_export_ok: true
 missing_sections: []
@@ -363,3 +363,7 @@ data_quality: "ok"
 因此，该角色卡的完整性不在于"写了多少"，
 
 而在于"正确标记了哪些部分是无法写的"。
+
+深层真实不可被文字描述，留白即设定。
+
+人类能够说出"深层真实是不可认知的"这一句话，但这一句话本身就是谬误。

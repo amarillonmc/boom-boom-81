@@ -6,8 +6,8 @@ source_url: "https://number81.xyz/index.php?topic=797.0"
 author: "Justfish"
 created_at_raw: "九月 24, 2025, 07:49 上午"
 created_at_iso: "2025-09-24T07:49:00+08:00"
-fetched_at_raw: "2026-10-14 23:46:38 +0800"
-fetched_at_iso: "2026-10-14T23:46:38.052104+08:00"
+fetched_at_raw: "2026-11-05 08:53:49 +0800"
+fetched_at_iso: "2026-11-05T08:53:49.750370+08:00"
 has_spoiler: false
 spoiler_export_ok: true
 missing_sections: []
@@ -104,6 +104,7 @@ GigaChad (https://number81.xyz/index.php?topic=4495)
 埃尔埃德（EL-ID） (https://number81.xyz/index.php?topic=4943)
 秋久久 (https://number81.xyz/index.php?topic=4985)
 招财进宝 (https://number81.xyz/index.php?topic=4992)
+普拉蒂娜（Platina） (https://number81.xyz/index.php?topic=5194)
 
 **神上（位面之主~单体）：**
 恐怖铁皮人 (https://number81.xyz/index.php?topic=2562)

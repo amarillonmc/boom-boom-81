@@ -6,8 +6,8 @@ source_url: "https://number81.xyz/index.php?topic=4196.0"
 author: "galekkomari"
 created_at_raw: "四月 23, 2026, 09:08 下午"
 created_at_iso: "2026-04-23T21:08:00+08:00"
-fetched_at_raw: "2026-09-11 10:49:07 +0800"
-fetched_at_iso: "2026-09-11T10:49:07.186835+08:00"
+fetched_at_raw: "2026-11-05 09:12:24 +0800"
+fetched_at_iso: "2026-11-05T09:12:24.488172+08:00"
 has_spoiler: false
 spoiler_export_ok: true
 missing_sections: []
@@ -102,7 +102,7 @@ data_quality: "ok"
 **第一部分：核心身份 (Core Identity)**
 
 **真名:** 薮胞 (Cellval)
-**职阶:** Shielder （也具有 Saber，Lancer，Assassin 适性）
+**职阶:** Shielder （也具有 Saber，Lancer，Assassin，Berserker 适性）
 **稀有度:** ★★★★ (SR)
 **出处:** 动物朋友3 (Kemono Friends 3)
 **地域:** 加帕里公园
