@@ -6,8 +6,8 @@ source_url: "https://number81.xyz/index.php?topic=797.0"
 author: "Justfish"
 created_at_raw: "九月 24, 2025, 07:49 上午"
 created_at_iso: "2025-09-24T07:49:00+08:00"
-fetched_at_raw: "2026-11-05 08:53:49 +0800"
-fetched_at_iso: "2026-11-05T08:53:49.750370+08:00"
+fetched_at_raw: "2026-12-06 09:24:41 +0800"
+fetched_at_iso: "2026-12-06T09:24:41.802400+08:00"
 has_spoiler: false
 spoiler_export_ok: true
 missing_sections: []
@@ -105,6 +105,7 @@ GigaChad (https://number81.xyz/index.php?topic=4495)
 秋久久 (https://number81.xyz/index.php?topic=4985)
 招财进宝 (https://number81.xyz/index.php?topic=4992)
 普拉蒂娜（Platina） (https://number81.xyz/index.php?topic=5194)
+人修罗 (https://number81.xyz/index.php?topic=5223)
 
 **神上（位面之主~单体）：**
 恐怖铁皮人 (https://number81.xyz/index.php?topic=2562)
@@ -199,6 +200,7 @@ Lord·of·罪罚 (ロード・オブ・ザイバツ) (https://number81.xyz/index
 天体之魔法少女 - 满天星 (https://number81.xyz/index.php?topic=4223)
 网友手操五条悟 (https://number81.xyz/index.php?topic=4558)
 麦提艾尔（Mighty-Al） (https://number81.xyz/index.php?topic=4944)
+高原 夕 (https://number81.xyz/index.php?topic=5222)
 
 **准神（理论上应该是神级，但表现不到神级）：**
 「万象天灵」坤仑 (https://number81.xyz/index.php?topic=424)
@@ -229,6 +231,7 @@ Mega图图犬 (Mega Smeargle) (https://number81.xyz/index.php?topic=3920)
 那个打群架永远会来撑场面的很强很强但永远没声没息躺下的哥们 (https://number81.xyz/index.php?topic=4557)
 你说的对，这就是奎桑提 (https://number81.xyz/index.php?topic=4916)
 "交通亭"量产型 (https://number81.xyz/index.php?topic=4982)
+刀 (https://number81.xyz/index.php?topic=5221)
 
 **狂（战斗力远超常人/大多数异态魔女的常态战力）：**
 Hank (https://number81.xyz/index.php?topic=683)
@@ -270,6 +273,8 @@ The Peace Keeper: AL-2S / 天童爱丽丝#2 (https://number81.xyz/index.php?topi
 史蒂夫 (操作者：Dream) (https://number81.xyz/index.php?topic=4115)
 日车宽见 (Hiromi Higuruma) (https://number81.xyz/index.php?topic=4116)
 重岳 (https://number81.xyz/index.php?topic=4681)
+白垩纪幸存者 (https://number81.xyz/index.php?topic=5211)
+黑木玄斋 (https://number81.xyz/index.php?topic=5224)
 
 **强/凶（战斗力超出绝大多数人）：**
 "不幸的幸运枪手" 蓝芸 (https://number81.xyz/index.php?topic=1530)
@@ -279,6 +284,8 @@ The Peace Keeper: AL-2S / 天童爱丽丝#2 (https://number81.xyz/index.php?topi
 追寻者 - 绯 (The Seeker - Crimson) (https://number81.xyz/index.php?topic=1821)
 天王新 (https://number81.xyz/index.php?topic=2503)
 88mm Flak41 (https://number81.xyz/index.php?topic=4159)
+"左手"泰特斯·白杨 (https://number81.xyz/index.php?topic=5205)
+【一招决死】 (https://number81.xyz/index.php?topic=5209)
 
 **并（战斗力超出常人/大多数异态魔女的完全无加成时的战力）：**
 Sanford & Deimos (https://number81.xyz/index.php?topic=692)
@@ -393,6 +400,11 @@ KING (https://number81.xyz/index.php?topic=982)
 [url="https://number81.xyz/index.php?topic=4360"]羽一[/url]
 [url="https://number81.xyz/index.php?topic=4468"]念星歌[/url]
 [url="https://number81.xyz/index.php?topic=4495"]GigaChad[/url]
+[url="https://number81.xyz/index.php?topic=4868"]伊卡菈-德拉卡娜鲁（Ikara-Drakanaruk）[/url]
+[url="https://number81.xyz/index.php?topic=4943"]埃尔埃德（EL-ID）[/url]
+[url="https://number81.xyz/index.php?topic=4985"]秋久久[/url]
+[url="https://number81.xyz/index.php?topic=4992"]招财进宝[/url]
+[url="https://number81.xyz/index.php?topic=5194"]普拉蒂娜（Platina）[/url]
 
 [b][size=4]神上（位面之主~单体）：[/size][/b]
 [url="https://number81.xyz/index.php?topic=2562"]恐怖铁皮人[/url]
@@ -428,6 +440,8 @@ KING (https://number81.xyz/index.php?topic=982)
 [url="https://number81.xyz/index.php?topic=4387"]破军[/url]
 [url="https://number81.xyz/index.php?topic=4466"]DOOM[/url]
 [url="https://number81.xyz/index.php?topic=4582"]The B.E.S.T.[/url]
+[url="https://number81.xyz/index.php?topic=4731"]The DOOM[/url]
+[url="https://number81.xyz/index.php?topic=4798"]"话怒无（Hunumu）"贝利尔（Belial）[/url]
 
 [b][size=4]神下~神中（概念神/规则神/大部分【异态魔女】的上限战力）：[/size][/b]
 [url="https://number81.xyz/index.php?topic=506"]琉彩[/url]
@@ -484,6 +498,7 @@ KING (https://number81.xyz/index.php?topic=982)
 [url="https://number81.xyz/index.php?topic=4161"]【白胡子】爱德华·纽盖特[/url]
 [url="https://number81.xyz/index.php?topic=4223"]天体之魔法少女 - 满天星[/url]
 [url="https://number81.xyz/index.php?topic=4558"]网友手操五条悟[/url]
+[url="https://number81.xyz/index.php?topic=4944"]麦提艾尔（Mighty-Al）[/url]
 
 [b][size=4]准神（理论上应该是神级，但表现不到神级）：[/size][/b]
 [url="https://number81.xyz/index.php?topic=424"]「万象天灵」坤仑[/url]
@@ -512,6 +527,9 @@ KING (https://number81.xyz/index.php?topic=982)
 [url="https://number81.xyz/index.php?topic=1230"]大力·D·一聋[/url]
 [url="https://number81.xyz/index.php?topic=3920"]Mega图图犬 (Mega Smeargle)[/url]
 [url="https://number81.xyz/index.php?topic=4557"]那个打群架永远会来撑场面的很强很强但永远没声没息躺下的哥们[/url]
+[url="https://number81.xyz/index.php?topic=4916"]你说的对，这就是奎桑提[/url]
+[url="https://number81.xyz/index.php?topic=4982"]"交通亭"量产型[/url]
+[url="https://number81.xyz/index.php?topic=5221"]刀[/url]
 
 [b][size=4]狂（战斗力远超常人/大多数异态魔女的常态战力）：[/size][/b]
 [url="https://number81.xyz/index.php?topic=683"]Hank[/url]
@@ -553,6 +571,7 @@ KING (https://number81.xyz/index.php?topic=982)
 [url="https://number81.xyz/index.php?topic=4115"]史蒂夫 (操作者：Dream)[/url]
 [url="https://number81.xyz/index.php?topic=4116"]日车宽见 (Hiromi Higuruma)[/url]
 [url="https://number81.xyz/index.php?topic=4681"]重岳[/url]
+[url="https://number81.xyz/index.php?topic=5211"]白垩纪幸存者[/url]
 
 [b][size=4]强/凶（战斗力超出绝大多数人）：[/size][/b]
 [url="https://number81.xyz/index.php?topic=1530"]"不幸的幸运枪手" 蓝芸[/url]
@@ -562,6 +581,8 @@ KING (https://number81.xyz/index.php?topic=982)
 [url="https://number81.xyz/index.php?topic=1821"]追寻者 - 绯 (The Seeker - Crimson)[/url]
 [url="https://number81.xyz/index.php?topic=2503"]天王新[/url]
 [url="https://number81.xyz/index.php?topic=4159"]88mm Flak41[/url]
+[url="https://number81.xyz/index.php?topic=5205"]"左手"泰特斯·白杨[/url]
+[url="https://number81.xyz/index.php?topic=5209"]【一招决死】[/url]
 
 [b][size=4]并（战斗力超出常人/大多数异态魔女的完全无加成时的战力）：[/size][/b]
 [url="https://number81.xyz/index.php?topic=692"]Sanford & Deimos[/url]
